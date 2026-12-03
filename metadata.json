@@ -1,0 +1,6 @@
+{
+  "name": "Smart Farm-to-Buyer Marketplace",
+  "description": "Direct farm-to-buyer agricultural marketplace connecting smallholder farmers with buyers through multilingual voice input, neat order tracking, QR traceability, live market rates, and surplus food donation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
